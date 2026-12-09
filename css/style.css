@@ -1,17 +1,21 @@
 /* Gemeinsames Aussehen für alle Seiten */
-body {
-  font-family: system-ui, sans-serif;
+hero. {
+  font-family:Arial, Helvetica, sans-serif;
   margin: 0;
-  line-height: 1.5;
-  color: #f604c2;
+  line-height: 500px
+  color: pink;
+  backround-image: img src="bilder/istockphoto-2223597839-612x612.jpg" alt="…">
+  backround-size: cover;
+  backround-position: center;
+  
 }
 header {
   background: #6ebff4;
-  color: rgb(250, 0, 196);
+  color: rgb(255, 0, 200);
   padding: 16px;
 }
 nav a {
-  color: rgb(248, 4, 228);
+  color: rgb(255, 0, 234);
   margin-right: 12px;
 }
 main {
