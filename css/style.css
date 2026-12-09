@@ -2,15 +2,10 @@
 hero. {
   font-family:Arial, Helvetica, sans-serif;
   margin: 0;
-  line-height: 500px
-  color: pink;
-  backround-image: img src="bilder/istockphoto-2223597839-612x612.jpg" alt="…">
-  backround-size: cover;
-  backround-position: center;
-  
+  line-height: color:rgb(255, 0, 200)
 }
 header {
-  background: #6ebff4;
+  background: #8ee1ed;
   color: rgb(255, 0, 200);
   padding: 16px;
 }
@@ -19,6 +14,8 @@ nav a {
   margin-right: 12px;
 }
 main {
+  background-color: #65d7e8;
+
   max-width: 800px;
   margin: 0 auto;
   padding: 16px;
@@ -27,4 +24,15 @@ footer {
   text-align: center;
   color: #11e90a;
   padding: 16px;
+}
+
+body{
+  background-color: #65d7e8;
+  color: rgb(255, 0, 200);
+}
+h1{
+ font-family: brush system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+h2{
+  font-family: brush system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
