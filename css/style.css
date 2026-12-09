@@ -3,15 +3,15 @@ body {
   font-family: system-ui, sans-serif;
   margin: 0;
   line-height: 1.5;
-  color: #222;
+  color: #f604c2;
 }
 header {
-  background: #2f5bea;
-  color: white;
+  background: #6ebff4;
+  color: rgb(250, 0, 196);
   padding: 16px;
 }
 nav a {
-  color: white;
+  color: rgb(248, 4, 228);
   margin-right: 12px;
 }
 main {
@@ -21,6 +21,6 @@ main {
 }
 footer {
   text-align: center;
-  color: #666;
+  color: #11e90a;
   padding: 16px;
 }
